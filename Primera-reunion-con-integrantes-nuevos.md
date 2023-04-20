@@ -1,0 +1,1 @@
+El día 11/04/2023 realizamos la primer reunion del año una vez conformado el grupo con sus nuevos integrantes para poder presentarnos entre todos y ponernos al tanto de las actividades a realizar. Presentamos el proyecto realizado el año pasado para debatir ideas y acomodarlo al desafio propuesto por la institucion este año.
