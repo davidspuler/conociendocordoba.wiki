@@ -1,0 +1,1 @@
+El dia 19/04/2023 Realizamos la segunda reunion donde se establecio una division de tareas para cumplir el sprint 0 y donde definimos que el proyecto sera una pagina web donde se puedan ofrecer paquetes turisticos en la provincia de cordoba.
