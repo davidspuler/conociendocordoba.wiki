@@ -1,0 +1,1 @@
+El dia 1/05/23 nos reunimos para dividir que subiria cada uno a cada modulo y componente en angular, tambien se dividio el trabajo sobre el backend.
