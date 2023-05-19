@@ -1,0 +1,2 @@
+Se presentó un informe detallado sobre el estado actual del proyecto, incluyendo los hitos alcanzados, los problemas identificados y los avances realizados hasta la fecha. 
+Se dedicó tiempo a analizar los obstáculos que han surgido durante el proyecto y se propusieron soluciones potenciales. Se asignaron tareas y responsabilidades específicas a los miembros del equipo.
