@@ -1,0 +1,1 @@
+En el día de la fecha el grupo de trabajo “Conociendo Córdoba”, realizó una última reunión antes del cierre del Sprint N° 3, mediante la cual se plasmaron los objetivos realizados por cada participante, y las problemáticas surgidas, planteándose las dificultades y qué podría mejorarse en el próximo sprint. Dándose cumplimiento a lo requerido hasta ahora en el proyecto.
